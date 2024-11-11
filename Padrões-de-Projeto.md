@@ -9,12 +9,31 @@ Exemplo de uso:
 
 
 Padrão Observador: utilizamos o padrão observador para incluir os candidatos que se inscreveram para uma vaga, além disso, criamos uma função para que toda vez que for adicionado um beneficio a vaga, todos os observadores(candidatos) sejam avisados.
+
 ![image](https://github.com/user-attachments/assets/cfc4467c-7f5f-425c-87d4-eef06d50382d)
 
 ![image](https://github.com/user-attachments/assets/de713313-64c3-49ae-a018-39aaccb1b8a4)
 
 Exemplo de uso:
 
-![image](https://github.com/user-attachments/assets/5e67e58f-5d83-4fc4-a597-5c8c26ac4b54)
+![image](https://github.com/user-attachments/assets/4dbbd653-2c24-4206-8f18-0905688e1af4)
 
+Padrão decorador: Utilizamos o padrão decorador para que possamos adicionar benefícios a vaga
+
+![image](https://github.com/user-attachments/assets/d4634caf-deb7-437c-82dd-7389ecd39be8)
+
+![image](https://github.com/user-attachments/assets/1ab993d3-6021-4ea4-a18e-fcc0d34eb732)
+
+Exemplo de uso:
+
+![image](https://github.com/user-attachments/assets/dfdba18b-137c-4139-8242-3013c33b937d)
+
+
+Padrão Fachada: utilizamos o padrão fachada para automatizar a inserção de todos os benefícios a vaga.
+
+![image](https://github.com/user-attachments/assets/a0b2cf31-6566-4011-ba69-bfaf1f9632c0)
+
+Exemplo de uso:
+
+![image](https://github.com/user-attachments/assets/8002028e-ca92-4907-922e-81805fc0a060)
 
