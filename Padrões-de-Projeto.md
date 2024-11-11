@@ -37,3 +37,10 @@ Exemplo de uso:
 
 ![image](https://github.com/user-attachments/assets/8002028e-ca92-4907-922e-81805fc0a060)
 
+
+Injeção de dependências: apesar de não ser um padrão de projeto(mesmo havendo estudos sobre isso), utilizamos injeção de dependências quando criamos a classe vaga, onde a classe recebe as suas dependências via construtor.
+
+![image](https://github.com/user-attachments/assets/10049ab1-def1-4959-8589-58f4bdf7fdcc)
+
+
+
