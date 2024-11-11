@@ -1,4 +1,4 @@
-Padrão Fabrica: Usamos o padrão fabrica para criar instancias de candidatos. 
+Padrão Fabrica: Usamos o padrão fabrica para criar instancias de candidatos, visto que, futuramente poderia ser implementado vários tipos de candidatos separados por exemplo por suas áreas de atuação. 
 
 ![image](https://github.com/user-attachments/assets/696d26a4-b161-427d-bd16-7afab6e5afa6)
 
@@ -18,7 +18,7 @@ Exemplo de uso:
 
 ![image](https://github.com/user-attachments/assets/4dbbd653-2c24-4206-8f18-0905688e1af4)
 
-Padrão decorador: Utilizamos o padrão decorador para que possamos adicionar benefícios a vaga
+Padrão decorador: Utilizamos o padrão decorador para que possamos adicionar benefícios a vaga, visto que a vaga pode ter vários benefícios, esse padrão ajuda a estender o código sem altera-lo 
 
 ![image](https://github.com/user-attachments/assets/d4634caf-deb7-437c-82dd-7389ecd39be8)
 
@@ -29,7 +29,7 @@ Exemplo de uso:
 ![image](https://github.com/user-attachments/assets/dfdba18b-137c-4139-8242-3013c33b937d)
 
 
-Padrão Fachada: utilizamos o padrão fachada para automatizar a inserção de todos os benefícios a vaga.
+Padrão Fachada: utilizamos o padrão fachada para automatizar a inserção de todos os benefícios a vaga para caso a empresa resolva fornecer todos os benefícios possíveis no sistema, poder colocar todos de uma vez, sem precisar adicionar um por um manualmente.
 
 ![image](https://github.com/user-attachments/assets/a0b2cf31-6566-4011-ba69-bfaf1f9632c0)
 
